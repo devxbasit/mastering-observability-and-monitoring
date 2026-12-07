@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OTEL.PaymentsApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c95b3d88fd3a00af3f9128f2674fa7c6237e651b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ac820f60a4f713775a1f3c23edc76be3f568aeb")]
 [assembly: System.Reflection.AssemblyProductAttribute("OTEL.PaymentsApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OTEL.PaymentsApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

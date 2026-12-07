@@ -18,7 +18,7 @@ public sealed class PaymentService(IConfiguration configuration, IHttpClientFact
     public async Task<bool> ProcessPayment(AddNewPaymentRequestDto requestDto)
     {
         using var activity = _activitySource.StartActivity("ProcessPayment", ActivityKind.Internal);
-        activity?.SetTag("payment.amount", requestDto.AmountInUsd);
+        activity?.SetTag("payment.amount", requestDto.Amount);
         activity?.SetTag("payment.account.source", requestDto.FromAccount);
         activity?.SetTag("payment.account.destination", requestDto.ToAccount);
 
@@ -33,7 +33,7 @@ public sealed class PaymentService(IConfiguration configuration, IHttpClientFact
                 return false;
             }
 
-            await GetCurrencyConversion(requestDto.AmountInUsd);
+            await GetCurrencyConversion(requestDto.Amount);
 
             activity?.AddEvent(new ActivityEvent("Payment Completed"));
             activity?.SetStatus(ActivityStatusCode.Ok, "Payment Completed Successfully!");
@@ -52,9 +52,9 @@ public sealed class PaymentService(IConfiguration configuration, IHttpClientFact
     private async Task<bool> ValidatePaymentRequest(AddNewPaymentRequestDto requestDto)
     {
         using var activity = _activitySource.StartActivity("ValidatePaymentRequest", ActivityKind.Internal);
-        activity?.SetTag("payment.amount", requestDto.AmountInUsd);
+        activity?.SetTag("payment.amount", requestDto.Amount);
 
-        if (requestDto.AmountInUsd <= 0)
+        if (requestDto.Amount <= 0)
         {
             await Task.CompletedTask;
             return false;

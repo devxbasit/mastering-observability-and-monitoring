@@ -11,3 +11,16 @@
 /Users/basit/Documents/Github@devxbasit/DotNetCoreInAction/Monitoring-And-Logging/OTEL/OTEL.Core/obj/Debug/net10.0/OTEL.Core.pdb
 /Users/basit/Documents/Github@devxbasit/DotNetCoreInAction/Monitoring-And-Logging/OTEL/OTEL.Core/obj/Debug/net10.0/ref/OTEL.Core.dll
 /Users/basit/Documents/Github@devxbasit/DotNetCoreInAction/Monitoring-And-Logging/OTEL/OTEL.Core/obj/Debug/net10.0/OTEL.Core.csproj.Up2Date
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/bin/Debug/net10.0/OTEL.Core.deps.json
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/bin/Debug/net10.0/OTEL.Core.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/bin/Debug/net10.0/OTEL.Core.pdb
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.AssemblyInfoInputs.cache
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.AssemblyInfo.cs
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.csproj.CoreCompileInputs.cache
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.sourcelink.json
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/refint/OTEL.Core.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.pdb
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/ref/OTEL.Core.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/obj/Debug/net10.0/OTEL.Core.csproj.Up2Date

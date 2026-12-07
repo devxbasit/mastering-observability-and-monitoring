@@ -25,9 +25,8 @@ public class ManagePaymentsController(IPaymentsService paymentService, INotifica
             return Ok("Something went wrong during the payment.");
         }
 
-        return Ok($"Payment of {requestDto.AmountInUsd} has been processed successfully!");
+        return Ok($"Payment of {requestDto.Amount} has been processed successfully!");
     }
-    
 }
 
 
@@ -35,5 +34,6 @@ public sealed class AddNewPaymentRequestDto
 {
     public Guid FromAccount { get; set; }
     public Guid ToAccount { get; set; }
-    public Decimal AmountInUsd { get; set; }
+    public Decimal Amount { get; set; }
+    public string CurrencyCode { get; set; } = null!;
 }
