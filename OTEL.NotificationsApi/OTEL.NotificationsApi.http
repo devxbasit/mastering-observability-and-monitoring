@@ -1,0 +1,6 @@
+@OTEL.NotificationsApi_HostAddress = http://localhost:5183
+
+GET {{OTEL.NotificationsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

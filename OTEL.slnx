@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OTEL.AccountsApi/OTEL.AccountsApi.csproj" />
+  <Project Path="OTEL.Core/OTEL.Core.csproj" />
+  <Project Path="OTEL.NotificationsApi/OTEL.NotificationsApi.csproj" />
+  <Project Path="OTEL.PaymentsApi/OTEL.PaymentsApi.csproj" />
+</Solution>
