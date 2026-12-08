@@ -11,7 +11,7 @@ public interface IPaymentsService
     Task<bool> ProcessPayment(AddNewPaymentRequestDto requestDto);
 }
 
-public sealed class PaymentService(IConfiguration configuration, IHttpClientFactory httpClientFactory) : IPaymentsService
+public sealed class PaymentService(IConfiguration _configuration, IHttpClientFactory _httpClientFactory) : IPaymentsService
 {
     private static readonly ActivitySource _activitySource = new(ActivitySourceNames.PaymentsApi);
 
@@ -66,7 +66,7 @@ public sealed class PaymentService(IConfiguration configuration, IHttpClientFact
 
     private async Task<Decimal> GetCurrencyConversion(decimal amount)
     {
-        var client = httpClientFactory.CreateClient(HttpClientNames.CurrencyConversionApiHttpClient);
+        var client = _httpClientFactory.CreateClient(HttpClientNames.CurrencyConversionApiHttpClient);
         var response = await client.GetAsync("v6/latest/USD");
         response.EnsureSuccessStatusCode();
 

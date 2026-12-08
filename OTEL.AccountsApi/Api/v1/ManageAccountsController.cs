@@ -8,10 +8,6 @@ namespace OTEL.AccountsApi.Api.v1;
 [ApiController]
 public class ManageAccountsController(IAccountsService accountsService): ControllerBase
 {
-    // Todo: 
-    // Implement otel with sql server
-    // Implement otel with rabbit mq consumer
-
     [HttpPost("debit")]
     public async Task<IActionResult> DebitAccount([FromBody]DebitAccountRequestDto payload )
     {

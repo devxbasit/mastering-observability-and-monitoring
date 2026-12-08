@@ -1,7 +1,9 @@
 using System.Data;
+using System.Diagnostics;
 using Dapper;
 using Microsoft.Data.SqlClient;
 using OTEL.AccountsApi.Models;
+using OTEL.Core;
 
 namespace OTEL.AccountsApi.Services;
 
@@ -10,12 +12,13 @@ public interface IAccountsService
     public Task<bool> DebitAccount(Guid fromAccount, decimal amountInEuro);
 }
 
-public class AccountsService(IConfiguration configuration) : IAccountsService
+public class AccountsService(IConfiguration _configuration) : IAccountsService
 {
+    private readonly ActivitySource _activitySource = new ActivitySource(ActivitySourceNames.AccountsApi);
+    
     public async Task<bool> DebitAccount(Guid accountId, decimal amountInEuro)
     {
-        var connectionString = configuration.GetRequiredSection("ConnectionStrings").GetValue<string>("AccountsDbConnectionString");
-
+        var connectionString = _configuration.GetRequiredSection("ConnectionStrings").GetValue<string>("AccountsDbConnectionString");
         await using var connection = new SqlConnection(connectionString);
         var parameters = new DynamicParameters();
         parameters.Add("@AccountId", accountId, DbType.Guid);
