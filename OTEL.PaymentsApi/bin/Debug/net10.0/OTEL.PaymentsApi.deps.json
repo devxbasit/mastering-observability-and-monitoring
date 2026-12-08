@@ -10,13 +10,9 @@
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": "8.0.23",
           "OTEL.Core": "1.0.0",
+          "OTEL.Shared.Observability": "1.0.0",
           "OpenTelemetry.Exporter.Console": "1.21.0",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.21.0",
-          "OpenTelemetry.Exporter.Prometheus.AspNetCore": "1.21.0-beta.1",
-          "OpenTelemetry.Extensions.Hosting": "1.21.0",
-          "OpenTelemetry.Instrumentation.AspNetCore": "1.21.0",
-          "OpenTelemetry.Instrumentation.Http": "1.21.0",
-          "OpenTelemetry.Instrumentation.Runtime": "1.21.0",
           "Swashbuckle.AspNetCore": "6.6.2"
         },
         "runtime": {
@@ -35,6 +31,15 @@
           }
         }
       },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+          }
+        }
+      },
       "Microsoft.OpenApi/1.6.14": {
         "runtime": {
           "lib/netstandard2.0/Microsoft.OpenApi.dll": {
@@ -44,45 +49,45 @@
           }
         }
       },
-      "OpenTelemetry/1.21.0": {
+      "OpenTelemetry/1.22.0-rc.1": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.21.0.2267",
+            "fileVersion": "1.22.0.2291",
             "localPath": "OpenTelemetry.dll"
           }
         }
       },
-      "OpenTelemetry.Api/1.21.0": {
+      "OpenTelemetry.Api/1.22.0-rc.1": {
         "dependencies": {
           "System.Diagnostics.DiagnosticSource": "11.0.0"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Api.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.21.0.2267",
+            "fileVersion": "1.22.0.2291",
             "localPath": "OpenTelemetry.Api.dll"
           }
         }
       },
-      "OpenTelemetry.Api.ProviderBuilderExtensions/1.21.0": {
+      "OpenTelemetry.Api.ProviderBuilderExtensions/1.22.0-rc.1": {
         "dependencies": {
-          "OpenTelemetry.Api": "1.21.0"
+          "OpenTelemetry.Api": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.21.0.2267",
+            "fileVersion": "1.22.0.2291",
             "localPath": "OpenTelemetry.Api.ProviderBuilderExtensions.dll"
           }
         }
       },
       "OpenTelemetry.Exporter.Console/1.21.0": {
         "dependencies": {
-          "OpenTelemetry": "1.21.0"
+          "OpenTelemetry": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Exporter.Console.dll": {
@@ -94,7 +99,7 @@
       },
       "OpenTelemetry.Exporter.OpenTelemetryProtocol/1.21.0": {
         "dependencies": {
-          "OpenTelemetry": "1.21.0"
+          "OpenTelemetry": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll": {
@@ -104,33 +109,21 @@
           }
         }
       },
-      "OpenTelemetry.Exporter.Prometheus.AspNetCore/1.21.0-beta.1": {
+      "OpenTelemetry.Extensions.Hosting/1.22.0-rc.1": {
         "dependencies": {
-          "OpenTelemetry": "1.21.0"
-        },
-        "runtime": {
-          "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.21.0.2268",
-            "localPath": "OpenTelemetry.Exporter.Prometheus.AspNetCore.dll"
-          }
-        }
-      },
-      "OpenTelemetry.Extensions.Hosting/1.21.0": {
-        "dependencies": {
-          "OpenTelemetry": "1.21.0"
+          "OpenTelemetry": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Extensions.Hosting.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.21.0.2267",
+            "fileVersion": "1.22.0.2291",
             "localPath": "OpenTelemetry.Extensions.Hosting.dll"
           }
         }
       },
       "OpenTelemetry.Instrumentation.AspNetCore/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.AspNetCore.dll": {
@@ -142,7 +135,7 @@
       },
       "OpenTelemetry.Instrumentation.Http/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.Http.dll": {
@@ -154,13 +147,25 @@
       },
       "OpenTelemetry.Instrumentation.Runtime/1.21.0": {
         "dependencies": {
-          "OpenTelemetry.Api": "1.21.0"
+          "OpenTelemetry.Api": "1.22.0-rc.1"
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.Runtime.dll": {
             "assemblyVersion": "1.21.0.1607",
             "fileVersion": "1.21.0.1607",
             "localPath": "OpenTelemetry.Instrumentation.Runtime.dll"
+          }
+        }
+      },
+      "OpenTelemetry.Instrumentation.SqlClient/1.21.0": {
+        "dependencies": {
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.22.0-rc.1"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll": {
+            "assemblyVersion": "1.21.0.1610",
+            "fileVersion": "1.21.0.1610",
+            "localPath": "OpenTelemetry.Instrumentation.SqlClient.dll"
           }
         }
       },
@@ -220,6 +225,23 @@
             "fileVersion": "1.0.0.0"
           }
         }
+      },
+      "OTEL.Shared.Observability/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "OTEL.Core": "1.0.0",
+          "OpenTelemetry.Extensions.Hosting": "1.22.0-rc.1",
+          "OpenTelemetry.Instrumentation.AspNetCore": "1.21.0",
+          "OpenTelemetry.Instrumentation.Http": "1.21.0",
+          "OpenTelemetry.Instrumentation.Runtime": "1.21.0",
+          "OpenTelemetry.Instrumentation.SqlClient": "1.21.0"
+        },
+        "runtime": {
+          "OTEL.Shared.Observability.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -236,6 +258,13 @@
       "path": "microsoft.aspnetcore.openapi/8.0.23",
       "hashPath": "microsoft.aspnetcore.openapi.8.0.23.nupkg.sha512"
     },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a2c4Kp55miXT6G+DSb75pczXQJHgNMzPyZEyMxrrKxuQrgvctcDWJWD9fVe/uGbQdu4Z0c3B7AVKp1DXmD64nQ==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512"
+    },
     "Microsoft.OpenApi/1.6.14": {
       "type": "package",
       "serviceable": true,
@@ -243,26 +272,26 @@
       "path": "microsoft.openapi/1.6.14",
       "hashPath": "microsoft.openapi.1.6.14.nupkg.sha512"
     },
-    "OpenTelemetry/1.21.0": {
+    "OpenTelemetry/1.22.0-rc.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ynAzNO/ebDTPxARbz4z/HgL8azMk/iDk4GXFuIRQ6krr1+a5QMC4eoiXRl+e7COd+3RLyL/yTuE6bevwqbv4Bw==",
-      "path": "opentelemetry/1.21.0",
-      "hashPath": "opentelemetry.1.21.0.nupkg.sha512"
+      "sha512": "sha512-7gdo6e3QJJHZAy6vEkmCjjdHK4cFSsdkOZ3f//qTdQ3R8Y3a1ACE/r/X9+7OSr3GZbxJ8fwOYUcAqnFSptPrKw==",
+      "path": "opentelemetry/1.22.0-rc.1",
+      "hashPath": "opentelemetry.1.22.0-rc.1.nupkg.sha512"
     },
-    "OpenTelemetry.Api/1.21.0": {
+    "OpenTelemetry.Api/1.22.0-rc.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-KptD6ThegQORUzwot75zW2AUH6IDyKXH1R2yhovJPYfrzqSgHQidMfVfKLjaYEnJa5ySQgQm0RjuM6X+TCJ9yw==",
-      "path": "opentelemetry.api/1.21.0",
-      "hashPath": "opentelemetry.api.1.21.0.nupkg.sha512"
+      "sha512": "sha512-Dexeb6zVMKB4CCAGs+VrjvBCaVscQLMn39y6151SNV+a+LLvgTHZQRibn0jRQuN05OutMdE83Z9eaecrVuBhLw==",
+      "path": "opentelemetry.api/1.22.0-rc.1",
+      "hashPath": "opentelemetry.api.1.22.0-rc.1.nupkg.sha512"
     },
-    "OpenTelemetry.Api.ProviderBuilderExtensions/1.21.0": {
+    "OpenTelemetry.Api.ProviderBuilderExtensions/1.22.0-rc.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ZcBCBTGbzjj8Y+9UnZKbSjnRyKc2ub2IvvU68fFHKmyKzTS4hU+4/f0PO1GoIf7FTYLKTyw+l/EwLL/PPIDkxg==",
-      "path": "opentelemetry.api.providerbuilderextensions/1.21.0",
-      "hashPath": "opentelemetry.api.providerbuilderextensions.1.21.0.nupkg.sha512"
+      "sha512": "sha512-vRY2Gz7t/zKCWFa+v6D9DSvGJbCvMfDETyGNY6CyDPDb46MqZx3vG9uJIYw81avi6FWcCNcln1HAp8gf41Erxw==",
+      "path": "opentelemetry.api.providerbuilderextensions/1.22.0-rc.1",
+      "hashPath": "opentelemetry.api.providerbuilderextensions.1.22.0-rc.1.nupkg.sha512"
     },
     "OpenTelemetry.Exporter.Console/1.21.0": {
       "type": "package",
@@ -278,19 +307,12 @@
       "path": "opentelemetry.exporter.opentelemetryprotocol/1.21.0",
       "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Exporter.Prometheus.AspNetCore/1.21.0-beta.1": {
+    "OpenTelemetry.Extensions.Hosting/1.22.0-rc.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Q0aAozCDzs28KmfdnpF8DQ5z/rywf+Htc19mVQj1345LEHkSm5zrbr0fwlxsr/tPGqNzRf8a13Ae97l6hwyY+A==",
-      "path": "opentelemetry.exporter.prometheus.aspnetcore/1.21.0-beta.1",
-      "hashPath": "opentelemetry.exporter.prometheus.aspnetcore.1.21.0-beta.1.nupkg.sha512"
-    },
-    "OpenTelemetry.Extensions.Hosting/1.21.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-+cOZFDBLktHT8V/aUb2SXQVFNP5JrcX/F24TgHcbD2kd4SFcKlBMChYeU/K+Tg3nuL+4HAS7dcR7Y2+tcSnFbQ==",
-      "path": "opentelemetry.extensions.hosting/1.21.0",
-      "hashPath": "opentelemetry.extensions.hosting.1.21.0.nupkg.sha512"
+      "sha512": "sha512-9jf4J9RaikY22enqQkz1h6O2O6JykoLdXIrh0nv6lZQ7+F2O45HhAM3jxsDSjY5Uqe3siLUPFkPJYyjYd7DCNg==",
+      "path": "opentelemetry.extensions.hosting/1.22.0-rc.1",
+      "hashPath": "opentelemetry.extensions.hosting.1.22.0-rc.1.nupkg.sha512"
     },
     "OpenTelemetry.Instrumentation.AspNetCore/1.21.0": {
       "type": "package",
@@ -312,6 +334,13 @@
       "sha512": "sha512-CpkfBbVIHR6Jn8QrGwt7RtOEDyKOHL2rs9HL+5ckzvlsvQiJ5lHD/qvB7NqJuFZIvXnACSYB7AD0ycXITPQFPg==",
       "path": "opentelemetry.instrumentation.runtime/1.21.0",
       "hashPath": "opentelemetry.instrumentation.runtime.1.21.0.nupkg.sha512"
+    },
+    "OpenTelemetry.Instrumentation.SqlClient/1.21.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NTKS35ivMLpqWPOJlHZaNkc6y9BSw2xQ6yg4WppVgFPQmEZ2S1+GUtGzexj+usDAyiLPIXyClLEW1Bas5r2vyQ==",
+      "path": "opentelemetry.instrumentation.sqlclient/1.21.0",
+      "hashPath": "opentelemetry.instrumentation.sqlclient.1.21.0.nupkg.sha512"
     },
     "Swashbuckle.AspNetCore/6.6.2": {
       "type": "package",
@@ -349,6 +378,11 @@
       "hashPath": "system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
     },
     "OTEL.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OTEL.Shared.Observability/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

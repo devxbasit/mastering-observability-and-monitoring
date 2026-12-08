@@ -1,0 +1,16 @@
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Shared.Observability.deps.json
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Shared.Observability.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Shared.Observability.pdb
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Core.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Core.pdb
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.csproj.AssemblyReference.cache
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.GeneratedMSBuildEditorConfig.editorconfig
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.AssemblyInfoInputs.cache
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.AssemblyInfo.cs
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.csproj.CoreCompileInputs.cache
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.sourcelink.json
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Sha.86A9FE67.Up2Date
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/refint/OTEL.Shared.Observability.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/OTEL.Shared.Observability.pdb
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/obj/Debug/net10.0/ref/OTEL.Shared.Observability.dll

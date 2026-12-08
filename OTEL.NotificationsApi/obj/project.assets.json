@@ -32,6 +32,22 @@
           "buildMultiTargeting/Microsoft.Extensions.ApiDescription.Server.targets": {}
         }
       },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net10.0/_._": {}
+        }
+      },
       "Microsoft.OpenApi/1.6.14": {
         "type": "package",
         "compile": {
@@ -45,10 +61,10 @@
           }
         }
       },
-      "OpenTelemetry/1.21.0": {
+      "OpenTelemetry/1.22.0-rc.1": {
         "type": "package",
         "dependencies": {
-          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.21.0"
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "1.22.0-rc.1"
         },
         "compile": {
           "lib/net10.0/OpenTelemetry.dll": {
@@ -61,7 +77,7 @@
           }
         }
       },
-      "OpenTelemetry.Api/1.21.0": {
+      "OpenTelemetry.Api/1.22.0-rc.1": {
         "type": "package",
         "dependencies": {
           "System.Diagnostics.DiagnosticSource": "11.0.0"
@@ -77,10 +93,10 @@
           }
         }
       },
-      "OpenTelemetry.Api.ProviderBuilderExtensions/1.21.0": {
+      "OpenTelemetry.Api.ProviderBuilderExtensions/1.22.0-rc.1": {
         "type": "package",
         "dependencies": {
-          "OpenTelemetry.Api": "1.21.0"
+          "OpenTelemetry.Api": "1.22.0-rc.1"
         },
         "compile": {
           "lib/net10.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll": {
@@ -125,29 +141,10 @@
           }
         }
       },
-      "OpenTelemetry.Exporter.Prometheus.AspNetCore/1.21.0-beta.1": {
+      "OpenTelemetry.Extensions.Hosting/1.22.0-rc.1": {
         "type": "package",
         "dependencies": {
-          "OpenTelemetry": "[1.21.0, 2.0.0)"
-        },
-        "compile": {
-          "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll": {
-            "related": ".dll.sigstore.json;.xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll": {
-            "related": ".dll.sigstore.json;.xml"
-          }
-        },
-        "frameworkReferences": [
-          "Microsoft.AspNetCore.App"
-        ]
-      },
-      "OpenTelemetry.Extensions.Hosting/1.21.0": {
-        "type": "package",
-        "dependencies": {
-          "OpenTelemetry": "1.21.0"
+          "OpenTelemetry": "1.22.0-rc.1"
         },
         "compile": {
           "lib/net10.0/OpenTelemetry.Extensions.Hosting.dll": {
@@ -207,6 +204,22 @@
         },
         "runtime": {
           "lib/net10.0/OpenTelemetry.Instrumentation.Runtime.dll": {
+            "related": ".dll.sigstore.json;.xml"
+          }
+        }
+      },
+      "OpenTelemetry.Instrumentation.SqlClient/1.21.0": {
+        "type": "package",
+        "dependencies": {
+          "OpenTelemetry.Api.ProviderBuilderExtensions": "[1.21.0, 2.0.0)"
+        },
+        "compile": {
+          "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll": {
+            "related": ".dll.sigstore.json;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll": {
             "related": ".dll.sigstore.json;.xml"
           }
         }
@@ -298,6 +311,25 @@
         },
         "runtime": {
           "bin/placeholder/OTEL.Core.dll": {}
+        }
+      },
+      "OTEL.Shared.Observability/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "OTEL.Core": "1.0.0",
+          "OpenTelemetry.Extensions.Hosting": "1.22.0-rc.1",
+          "OpenTelemetry.Instrumentation.AspNetCore": "1.21.0",
+          "OpenTelemetry.Instrumentation.Http": "1.21.0",
+          "OpenTelemetry.Instrumentation.Runtime": "1.21.0",
+          "OpenTelemetry.Instrumentation.SqlClient": "1.21.0"
+        },
+        "compile": {
+          "bin/placeholder/OTEL.Shared.Observability.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/OTEL.Shared.Observability.dll": {}
         }
       }
     }
@@ -549,6 +581,35 @@
         "tools/netcoreapp2.1/System.Diagnostics.DiagnosticSource.dll"
       ]
     },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.0": {
+      "sha512": "a2c4Kp55miXT6G+DSb75pczXQJHgNMzPyZEyMxrrKxuQrgvctcDWJWD9fVe/uGbQdu4Z0c3B7AVKp1DXmD64nQ==",
+      "type": "package",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net10.0/_._",
+        "buildTransitive/net461/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyInjection.Abstractions.targets",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net11.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net11.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/net462/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
+        "microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+        "microsoft.extensions.dependencyinjection.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
     "Microsoft.OpenApi/1.6.14": {
       "sha512": "tTaBT8qjk3xINfESyOPE2rIellPvB7qpVqiWiyA/lACVvz+xOGiXhFUfohcx82NLbi5avzLW0lx+s6oAqQijfw==",
       "type": "package",
@@ -564,10 +625,10 @@
         "microsoft.openapi.nuspec"
       ]
     },
-    "OpenTelemetry/1.21.0": {
-      "sha512": "ynAzNO/ebDTPxARbz4z/HgL8azMk/iDk4GXFuIRQ6krr1+a5QMC4eoiXRl+e7COd+3RLyL/yTuE6bevwqbv4Bw==",
+    "OpenTelemetry/1.22.0-rc.1": {
+      "sha512": "7gdo6e3QJJHZAy6vEkmCjjdHK4cFSsdkOZ3f//qTdQ3R8Y3a1ACE/r/X9+7OSr3GZbxJ8fwOYUcAqnFSptPrKw==",
       "type": "package",
-      "path": "opentelemetry/1.21.0",
+      "path": "opentelemetry/1.22.0-rc.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -590,14 +651,14 @@
         "lib/netstandard2.1/OpenTelemetry.dll.sigstore.json",
         "lib/netstandard2.1/OpenTelemetry.xml",
         "opentelemetry-icon-color.png",
-        "opentelemetry.1.21.0.nupkg.sha512",
+        "opentelemetry.1.22.0-rc.1.nupkg.sha512",
         "opentelemetry.nuspec"
       ]
     },
-    "OpenTelemetry.Api/1.21.0": {
-      "sha512": "KptD6ThegQORUzwot75zW2AUH6IDyKXH1R2yhovJPYfrzqSgHQidMfVfKLjaYEnJa5ySQgQm0RjuM6X+TCJ9yw==",
+    "OpenTelemetry.Api/1.22.0-rc.1": {
+      "sha512": "Dexeb6zVMKB4CCAGs+VrjvBCaVscQLMn39y6151SNV+a+LLvgTHZQRibn0jRQuN05OutMdE83Z9eaecrVuBhLw==",
       "type": "package",
-      "path": "opentelemetry.api/1.21.0",
+      "path": "opentelemetry.api/1.22.0-rc.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -617,14 +678,14 @@
         "lib/netstandard2.0/OpenTelemetry.Api.dll.sigstore.json",
         "lib/netstandard2.0/OpenTelemetry.Api.xml",
         "opentelemetry-icon-color.png",
-        "opentelemetry.api.1.21.0.nupkg.sha512",
+        "opentelemetry.api.1.22.0-rc.1.nupkg.sha512",
         "opentelemetry.api.nuspec"
       ]
     },
-    "OpenTelemetry.Api.ProviderBuilderExtensions/1.21.0": {
-      "sha512": "ZcBCBTGbzjj8Y+9UnZKbSjnRyKc2ub2IvvU68fFHKmyKzTS4hU+4/f0PO1GoIf7FTYLKTyw+l/EwLL/PPIDkxg==",
+    "OpenTelemetry.Api.ProviderBuilderExtensions/1.22.0-rc.1": {
+      "sha512": "vRY2Gz7t/zKCWFa+v6D9DSvGJbCvMfDETyGNY6CyDPDb46MqZx3vG9uJIYw81avi6FWcCNcln1HAp8gf41Erxw==",
       "type": "package",
-      "path": "opentelemetry.api.providerbuilderextensions/1.21.0",
+      "path": "opentelemetry.api.providerbuilderextensions/1.22.0-rc.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -644,7 +705,7 @@
         "lib/netstandard2.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll.sigstore.json",
         "lib/netstandard2.0/OpenTelemetry.Api.ProviderBuilderExtensions.xml",
         "opentelemetry-icon-color.png",
-        "opentelemetry.api.providerbuilderextensions.1.21.0.nupkg.sha512",
+        "opentelemetry.api.providerbuilderextensions.1.22.0-rc.1.nupkg.sha512",
         "opentelemetry.api.providerbuilderextensions.nuspec"
       ]
     },
@@ -705,31 +766,10 @@
         "opentelemetry.exporter.opentelemetryprotocol.nuspec"
       ]
     },
-    "OpenTelemetry.Exporter.Prometheus.AspNetCore/1.21.0-beta.1": {
-      "sha512": "Q0aAozCDzs28KmfdnpF8DQ5z/rywf+Htc19mVQj1345LEHkSm5zrbr0fwlxsr/tPGqNzRf8a13Ae97l6hwyY+A==",
+    "OpenTelemetry.Extensions.Hosting/1.22.0-rc.1": {
+      "sha512": "9jf4J9RaikY22enqQkz1h6O2O6JykoLdXIrh0nv6lZQ7+F2O45HhAM3jxsDSjY5Uqe3siLUPFkPJYyjYd7DCNg==",
       "type": "package",
-      "path": "opentelemetry.exporter.prometheus.aspnetcore/1.21.0-beta.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "LICENSE.TXT",
-        "README.md",
-        "THIRD-PARTY-NOTICES.TXT",
-        "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll",
-        "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll.sigstore.json",
-        "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.xml",
-        "lib/net11.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll",
-        "lib/net11.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll.sigstore.json",
-        "lib/net11.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.xml",
-        "opentelemetry-icon-color.png",
-        "opentelemetry.exporter.prometheus.aspnetcore.1.21.0-beta.1.nupkg.sha512",
-        "opentelemetry.exporter.prometheus.aspnetcore.nuspec"
-      ]
-    },
-    "OpenTelemetry.Extensions.Hosting/1.21.0": {
-      "sha512": "+cOZFDBLktHT8V/aUb2SXQVFNP5JrcX/F24TgHcbD2kd4SFcKlBMChYeU/K+Tg3nuL+4HAS7dcR7Y2+tcSnFbQ==",
-      "type": "package",
-      "path": "opentelemetry.extensions.hosting/1.21.0",
+      "path": "opentelemetry.extensions.hosting/1.22.0-rc.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -749,7 +789,7 @@
         "lib/netstandard2.0/OpenTelemetry.Extensions.Hosting.dll.sigstore.json",
         "lib/netstandard2.0/OpenTelemetry.Extensions.Hosting.xml",
         "opentelemetry-icon-color.png",
-        "opentelemetry.extensions.hosting.1.21.0.nupkg.sha512",
+        "opentelemetry.extensions.hosting.1.22.0-rc.1.nupkg.sha512",
         "opentelemetry.extensions.hosting.nuspec"
       ]
     },
@@ -826,6 +866,32 @@
         "opentelemetry-icon-color.png",
         "opentelemetry.instrumentation.runtime.1.21.0.nupkg.sha512",
         "opentelemetry.instrumentation.runtime.nuspec"
+      ]
+    },
+    "OpenTelemetry.Instrumentation.SqlClient/1.21.0": {
+      "sha512": "NTKS35ivMLpqWPOJlHZaNkc6y9BSw2xQ6yg4WppVgFPQmEZ2S1+GUtGzexj+usDAyiLPIXyClLEW1Bas5r2vyQ==",
+      "type": "package",
+      "path": "opentelemetry.instrumentation.sqlclient/1.21.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.TXT",
+        "README.md",
+        "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll",
+        "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll.sigstore.json",
+        "lib/net10.0/OpenTelemetry.Instrumentation.SqlClient.xml",
+        "lib/net11.0/OpenTelemetry.Instrumentation.SqlClient.dll",
+        "lib/net11.0/OpenTelemetry.Instrumentation.SqlClient.dll.sigstore.json",
+        "lib/net11.0/OpenTelemetry.Instrumentation.SqlClient.xml",
+        "lib/net462/OpenTelemetry.Instrumentation.SqlClient.dll",
+        "lib/net462/OpenTelemetry.Instrumentation.SqlClient.dll.sigstore.json",
+        "lib/net462/OpenTelemetry.Instrumentation.SqlClient.xml",
+        "lib/netstandard2.0/OpenTelemetry.Instrumentation.SqlClient.dll",
+        "lib/netstandard2.0/OpenTelemetry.Instrumentation.SqlClient.dll.sigstore.json",
+        "lib/netstandard2.0/OpenTelemetry.Instrumentation.SqlClient.xml",
+        "opentelemetry-icon-color.png",
+        "opentelemetry.instrumentation.sqlclient.1.21.0.nupkg.sha512",
+        "opentelemetry.instrumentation.sqlclient.nuspec"
       ]
     },
     "Swashbuckle.AspNetCore/6.6.2": {
@@ -960,19 +1026,20 @@
       "type": "project",
       "path": "../OTEL.Core/OTEL.Core.csproj",
       "msbuildProject": "../OTEL.Core/OTEL.Core.csproj"
+    },
+    "OTEL.Shared.Observability/1.0.0": {
+      "type": "project",
+      "path": "../OTEL.Shared.Observability/OTEL.Shared.Observability.csproj",
+      "msbuildProject": "../OTEL.Shared.Observability/OTEL.Shared.Observability.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
       "Microsoft.AspNetCore.OpenApi >= 8.0.23",
       "OTEL.Core >= 1.0.0",
+      "OTEL.Shared.Observability >= 1.0.0",
       "OpenTelemetry.Exporter.Console >= 1.21.0",
       "OpenTelemetry.Exporter.OpenTelemetryProtocol >= 1.21.0",
-      "OpenTelemetry.Exporter.Prometheus.AspNetCore >= 1.21.0-beta.1",
-      "OpenTelemetry.Extensions.Hosting >= 1.21.0",
-      "OpenTelemetry.Instrumentation.AspNetCore >= 1.21.0",
-      "OpenTelemetry.Instrumentation.Http >= 1.21.0",
-      "OpenTelemetry.Instrumentation.Runtime >= 1.21.0",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
   },
@@ -1004,6 +1071,9 @@
           "projectReferences": {
             "/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/OTEL.Core.csproj": {
               "projectPath": "/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Core/OTEL.Core.csproj"
+            },
+            "/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/OTEL.Shared.Observability.csproj": {
+              "projectPath": "/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.Shared.Observability/OTEL.Shared.Observability.csproj"
             }
           }
         }
@@ -1034,26 +1104,6 @@
             "version": "[1.21.0, )"
           },
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": {
-            "target": "Package",
-            "version": "[1.21.0, )"
-          },
-          "OpenTelemetry.Exporter.Prometheus.AspNetCore": {
-            "target": "Package",
-            "version": "[1.21.0-beta.1, )"
-          },
-          "OpenTelemetry.Extensions.Hosting": {
-            "target": "Package",
-            "version": "[1.21.0, )"
-          },
-          "OpenTelemetry.Instrumentation.AspNetCore": {
-            "target": "Package",
-            "version": "[1.21.0, )"
-          },
-          "OpenTelemetry.Instrumentation.Http": {
-            "target": "Package",
-            "version": "[1.21.0, )"
-          },
-          "OpenTelemetry.Instrumentation.Runtime": {
             "target": "Package",
             "version": "[1.21.0, )"
           },

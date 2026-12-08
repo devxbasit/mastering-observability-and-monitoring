@@ -3,4 +3,5 @@
   <Project Path="OTEL.Core/OTEL.Core.csproj" />
   <Project Path="OTEL.NotificationsApi/OTEL.NotificationsApi.csproj" />
   <Project Path="OTEL.PaymentsApi/OTEL.PaymentsApi.csproj" />
+  <Project Path="OTEL.Shared.Observability/OTEL.Shared.Observability.csproj" />
 </Solution>

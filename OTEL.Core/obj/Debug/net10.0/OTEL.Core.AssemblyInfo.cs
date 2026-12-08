@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OTEL.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ac820f60a4f713775a1f3c23edc76be3f568aeb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+179691684ca34750655733c7f8a6a39e2aea444a")]
 [assembly: System.Reflection.AssemblyProductAttribute("OTEL.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OTEL.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

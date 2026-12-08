@@ -12,25 +12,20 @@ GO
 -- INSERT INTO Accounts VALUES(NEWID(), 1000.000)
 -- GO
 
-SELECT * FROM Accounts
-    GO
-
-
-
 CREATE OR ALTER PROC DebitAccount
-@FromAccount UNIQUEIDENTIFIER,
+@AccountId UNIQUEIDENTIFIER,
 @Amount DECIMAL
 AS
 BEGIN
 
-    IF NOT EXISTS(SELECT TOP 1 1 FROM Accounts WHERE AccountId <> @FromAccount)
+    IF NOT EXISTS(SELECT TOP 1 1 FROM Accounts WHERE AccountId = @AccountId)
     BEGIN
         SELECT -1 AS AccountId
         RETURN
     END 
 
 
-    IF NOT EXISTS(SELECT TOP 1 1 FROM Accounts WHERE AccountId = @FromAccount AND Balance < @Amount)
+    IF EXISTS(SELECT TOP 1 1 FROM Accounts WHERE AccountId = @AccountId AND Balance < @Amount)
     BEGIN
      SELECT -2 AS AccountId
      RETURN
@@ -39,20 +34,18 @@ BEGIN
 
     UPDATE Accounts SET
     Balance = Balance - (@Amount)
-    WHERE AccountId = @FromAccount
+    WHERE AccountId = @AccountId
 
     SELECT 1 AS AccountId
 
 END
 GO
 
-SELECT * FROM Accounts
-    GO
-
-exec DebitAccount '8F4241A0-A61E-4804-82BF-5EF79A258484', 100
+exec DebitAccount '7671119C-96C2-4372-801E-B39CEF2E15FD', 100
 
 
-
+-- SELECT * FROM Accounts
+-- UPDATE Accounts SET Balance = 2000
 
 
 

@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using OTEL.AccountsApi.Dtos.RequestDto;
 using OTEL.AccountsApi.Services;
 
 namespace OTEL.AccountsApi.Api.v1;
@@ -8,13 +9,16 @@ namespace OTEL.AccountsApi.Api.v1;
 public class ManageAccountsController(IAccountsService accountsService): ControllerBase
 {
     // Todo: 
-    // Implement Sql Server;
-    // Implement Rabbitmq consumer;
+    // Implement otel with sql server
+    // Implement otel with rabbit mq consumer
 
     [HttpPost("debit")]
-    public async Task<IActionResult> DebitAccount()
+    public async Task<IActionResult> DebitAccount([FromBody]DebitAccountRequestDto payload )
     {
-        await accountsService.DebitAccount(Guid.NewGuid(), 10);
-        return Ok("");
+        var resultDebitAccountResponse = await accountsService.DebitAccount(payload.FromAccount, payload.AmountInEuro);
+        
+        if (!resultDebitAccountResponse) return new UnprocessableEntityObjectResult("Something went wrong!");
+
+        return Ok($"Account Debited, TransactionId: {Guid.NewGuid()}");
     }
 }

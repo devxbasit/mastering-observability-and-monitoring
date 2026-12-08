@@ -139,7 +139,6 @@
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Exporter.Console.dll
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
-/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Extensions.Hosting.dll
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Instrumentation.AspNetCore.dll
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Instrumentation.Http.dll
@@ -185,3 +184,7 @@
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.pdb
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.genruntimeconfig.cache
 /Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/obj/Debug/net10.0/ref/OTEL.PaymentsApi.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OpenTelemetry.Instrumentation.SqlClient.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.Shared.Observability.dll
+/Users/basit/Documents/Github@devxbasit/mastering-observability-and-monitoring/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.Shared.Observability.pdb

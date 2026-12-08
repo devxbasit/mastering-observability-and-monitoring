@@ -1,7 +1,6 @@
 using System.Data;
 using Dapper;
 using Microsoft.Data.SqlClient;
-using OTEL.AccountsApi.Dtos.RequestDto;
 using OTEL.AccountsApi.Models;
 
 namespace OTEL.AccountsApi.Services;
@@ -10,7 +9,6 @@ public interface IAccountsService
 {
     public Task<bool> DebitAccount(Guid fromAccount, decimal amountInEuro);
 }
-
 
 public class AccountsService(IConfiguration configuration) : IAccountsService
 {
