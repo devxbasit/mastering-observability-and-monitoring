@@ -6,7 +6,7 @@ namespace OTEL.NotificationsApi.Api.V1;
 
 [Route("api/v1/notifications")]
 [ApiController]
-public class ManagerNotificationsController: ControllerBase
+public class ManageNotificationsController: ControllerBase
 {
     private static readonly ActivitySource _activitySource = new ActivitySource(ActivitySourceNames.NotificationsApi);
     

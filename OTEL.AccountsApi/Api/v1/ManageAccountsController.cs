@@ -8,14 +8,16 @@ namespace OTEL.AccountsApi.Api.v1;
 public class ManageAccountsController(IAccountsService accountsService) : ControllerBase
 {
     [HttpPost("debit")]
-    public async Task<IActionResult> DebitAccount([FromBody] DebitAccountRequestDto payload)
+    public async Task<IActionResult> DebitAccount([FromBody] DebitAccountRequestDto debitAccountRequestDto)
     {
-        var resultDebitAccountResponse = await accountsService.DebitAccount(payload.FromAccount, payload.AmountInEuro);
+        var resultDebitAccountResponse = await accountsService.DebitAccount(debitAccountRequestDto.AccountNumber, debitAccountRequestDto.AmountInDollar);
 
         if (!resultDebitAccountResponse)
         {
             return Ok(new DebitAccountResponseDto() { IsSuccess = false, TransactionId = Guid.NewGuid() });
         }
+
+        if (debitAccountRequestDto.AmountInDollar % 2 != 0) await Task.Delay(2000); 
 
         return Ok(new DebitAccountResponseDto() { IsSuccess = true, TransactionId = Guid.NewGuid() });
     }
@@ -24,8 +26,8 @@ public class ManageAccountsController(IAccountsService accountsService) : Contro
 
 public sealed class DebitAccountRequestDto
 {
-    public Guid FromAccount { get; set; }
-    public decimal AmountInEuro { get; set; }
+    public Guid AccountNumber { get; set; }
+    public decimal AmountInDollar { get; set; }
 }
 
 public sealed class DebitAccountResponseDto

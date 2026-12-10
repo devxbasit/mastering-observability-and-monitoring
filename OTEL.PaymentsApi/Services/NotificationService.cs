@@ -16,7 +16,7 @@ public sealed class NotificationService : INotificationService
 
     public NotificationService(IHttpClientFactory httpClientFactory)
     {
-        _httpClient = httpClientFactory.CreateClient(HttpClientNames.NotificationApiHttpClient);
+        _httpClient = httpClientFactory.CreateClient(HttpClientNames.NotificationsApiHttpClient);
     }
 
     public async Task<bool> SendNotification(Guid transactionId)

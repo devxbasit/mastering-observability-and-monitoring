@@ -1,12 +1,8 @@
-using OpenTelemetry;
-using OpenTelemetry.Metrics;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 using OTEL.Core;
-using OTEL.PaymentsApi.Services;
-using OTEL.PaymentsApi.Utils;
+using OTEL.PaymentsApi.Extensions;
 using OTEL.Shared.Observability.Extensions;
-
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,28 +10,16 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllers();
 
-
 builder.Services.AddObservability(ActivitySourceNames.PaymentsApi, "1.0");
-builder.Services.ConfigureOpenTelemetryTracerProvider(provider =>
-{
-    provider
-        .AddConsoleExporter()
-        .AddOtlpExporter();
-});
 
 
-builder.Services.AddSingleton<INotificationService, NotificationService>();
-builder.Services.AddSingleton<IPaymentsService, PaymentService>();
+builder.Services.ConfigureOpenTelemetryTracerProvider(provider => { provider.AddConsoleExporter().AddOtlpExporter(); });
 
-builder.Services.AddHttpClient(HttpClientNames.NotificationApiHttpClient , client =>
-{
-    client.BaseAddress = new Uri(builder.Configuration.GetRequiredSection("Integrations:Notifications:NotificationApiBaseUrl").Value);
-});
+// register http clients
+builder.Services.RegisterHttpClients(builder.Configuration);
 
-builder.Services.AddHttpClient(HttpClientNames.CurrencyConversionApiHttpClient , client =>
-{
-    client.BaseAddress = new Uri(builder.Configuration.GetRequiredSection("Integrations:CurrencyConversions:CurrencyConversionApiBaseUrl").Value);
-});
+// register singleton services
+builder.Services.RegisterSingletonServices();
 
 
 var app = builder.Build();

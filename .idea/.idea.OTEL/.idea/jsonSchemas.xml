@@ -14,6 +14,9 @@
                   <Item>
                     <option name="path" value="OTEL.AccountsApi/appsettings.json" />
                   </Item>
+                  <Item>
+                    <option name="path" value="OTEL.PaymentsApi/appsettings.json" />
+                  </Item>
                 </list>
               </option>
             </SchemaInfo>

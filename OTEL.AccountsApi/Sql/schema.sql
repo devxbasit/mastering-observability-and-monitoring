@@ -1,16 +1,24 @@
---CREATE DATABASE Accounts
---GO
-
---  CREATE TABLE Accounts (
---      AccountId UNIQUEIDENTIFIER NOT NULL,
---      Balance DECIMAL NOT NULL
---  )
-
-USE Accounts
-GO
-
--- INSERT INTO Accounts VALUES(NEWID(), 1000.000)
+-- CREATE DATABASE Accounts
 -- GO
+
+
+
+-- USE Accounts
+-- GO
+
+
+
+-- CREATE TABLE Accounts (
+--     AccountId UNIQUEIDENTIFIER NOT NULL,
+--     Balance DECIMAL(19, 4) NOT NULL
+-- )
+-- GO
+
+
+
+
+
+
 
 CREATE OR ALTER PROC DebitAccount
 @AccountId UNIQUEIDENTIFIER,
@@ -41,12 +49,18 @@ BEGIN
 END
 GO
 
-exec DebitAccount '7671119C-96C2-4372-801E-B39CEF2E15FD', 100
+
+ exec DebitAccount '4FB22FD8-5042-4C35-8A97-6B6239BCF8CB', 100
 
 
--- SELECT * FROM Accounts
+SELECT * FROM Accounts
+
+
+-- DELETE FROM Accounts
+-- INSERT INTO Accounts VALUES(NEWID(), 1000000.000)
+-- INSERT INTO Accounts VALUES(NEWID(), 5000000.000)
+-- GO
+
+
 -- UPDATE Accounts SET Balance = 2000
-
-
-
 

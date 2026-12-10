@@ -1,4 +1,6 @@
 using System.Diagnostics;
+using System.Text.Json;
+using System.Text.Json.Serialization;
 using OpenTelemetry.Trace;
 using OTEL.Core;
 using OTEL.PaymentsApi.Api.v1;
@@ -19,8 +21,7 @@ public sealed class PaymentService(IConfiguration _configuration, IHttpClientFac
     {
         using var activity = _activitySource.StartActivity("ProcessPayment", ActivityKind.Internal);
         activity?.SetTag("payment.amount", requestDto.Amount);
-        activity?.SetTag("payment.account.source", requestDto.FromAccount);
-        activity?.SetTag("payment.account.destination", requestDto.ToAccount);
+        activity?.SetTag("payment.account", requestDto.AccountNumber);
 
         try
         {
@@ -33,11 +34,17 @@ public sealed class PaymentService(IConfiguration _configuration, IHttpClientFac
                 return false;
             }
 
-            await GetCurrencyConversion(requestDto.Amount);
+            var amountInUsd = await GetCurrencyConversionToUsd(requestDto.CurrencyCode, requestDto.Amount);
+            var isAccountDebited = await DebitAccount(requestDto.AccountNumber, amountInUsd);
 
+            if (isAccountDebited)
+                activity?.SetStatus(ActivityStatusCode.Ok, "Account Debited Successfully!");
+            else
+                activity?.SetStatus(ActivityStatusCode.Ok, "Account Debit failed!");
+            
             activity?.AddEvent(new ActivityEvent("Payment Completed"));
-            activity?.SetStatus(ActivityStatusCode.Ok, "Payment Completed Successfully!");
-            return true;
+
+            return isAccountDebited;
         }
         catch (Exception ex)
         {
@@ -47,8 +54,8 @@ public sealed class PaymentService(IConfiguration _configuration, IHttpClientFac
             return false;
         }
     }
-
-
+    
+    
     private async Task<bool> ValidatePaymentRequest(AddNewPaymentRequestDto requestDto)
     {
         using var activity = _activitySource.StartActivity("ValidatePaymentRequest", ActivityKind.Internal);
@@ -64,14 +71,51 @@ public sealed class PaymentService(IConfiguration _configuration, IHttpClientFac
         return true;
     }
 
-    private async Task<Decimal> GetCurrencyConversion(decimal amount)
+    private async Task<Decimal> GetCurrencyConversionToUsd(string incomingCurrencyCode, decimal incomingAmount)
     {
         var client = _httpClientFactory.CreateClient(HttpClientNames.CurrencyConversionApiHttpClient);
-        var response = await client.GetAsync("v6/latest/USD");
+
+        var apiRoute = $"v6/a1769efa4e2f8f67a8acadf3/pair/{incomingCurrencyCode.Trim().ToUpper()}/USD/{incomingAmount.ToString().Trim()}";
+        var response = await client.GetAsync(apiRoute);
         response.EnsureSuccessStatusCode();
 
-        if (amount % 2 == 0) await Task.Delay(2000);
-
-        return (decimal)20.40;
+        var resultExchangeRateResponse = await response.Content.ReadFromJsonAsync<ExchangeRateResponseDto>();
+        return resultExchangeRateResponse.ConversionResult;
     }
+
+    private async Task<bool> DebitAccount(Guid accountNumber, decimal amountInDollar)
+    {
+        var client = _httpClientFactory.CreateClient(HttpClientNames.AccountsApiHttpClient);
+
+        var payload = new DebitAccountRequestDto() { AccountNumber = accountNumber, AmountInDollar = amountInDollar };
+
+        var resultDebitAccountResponse = await client.PostAsJsonAsync("api/v1/accounts/debit", payload);
+        resultDebitAccountResponse.EnsureSuccessStatusCode();
+
+        var debitAccountResponseDto = await resultDebitAccountResponse.Content.ReadFromJsonAsync<DebitAccountResponseDto>();
+
+        return debitAccountResponseDto?.IsSuccess ?? false;
+    }
+}
+
+public sealed class DebitAccountRequestDto
+{
+    public Guid AccountNumber { get; set; }
+    public decimal AmountInDollar { get; set; }
+}
+
+public sealed class DebitAccountResponseDto
+{
+    public bool IsSuccess { get; set; }
+    public Guid TransactionId { get; set; }
+}
+
+public sealed class ExchangeRateResponseDto
+{
+    [JsonPropertyName("result")] public string Result { get; set; }
+    [JsonPropertyName("error-type")] public string? ErrorType { get; set; }
+    [JsonPropertyName("base_code")] public string? BaseCode { get; set; }
+    [JsonPropertyName("target_code")] public string? TargetCode { get; set; }
+    [JsonPropertyName("conversion_rate")] public decimal ConversionRate { get; set; }
+    [JsonPropertyName("conversion_result")] public decimal ConversionResult { get; set; }
 }

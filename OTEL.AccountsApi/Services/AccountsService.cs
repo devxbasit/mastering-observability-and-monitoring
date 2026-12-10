@@ -9,20 +9,20 @@ namespace OTEL.AccountsApi.Services;
 
 public interface IAccountsService
 {
-    public Task<bool> DebitAccount(Guid fromAccount, decimal amountInEuro);
+    public Task<bool> DebitAccount(Guid accountNumber, decimal amountInDollar);
 }
 
 public class AccountsService(IConfiguration _configuration) : IAccountsService
 {
     private readonly ActivitySource _activitySource = new ActivitySource(ActivitySourceNames.AccountsApi);
     
-    public async Task<bool> DebitAccount(Guid accountId, decimal amountInEuro)
+    public async Task<bool> DebitAccount(Guid accountNumber, decimal amountInDollar)
     {
         var connectionString = _configuration.GetRequiredSection("ConnectionStrings").GetValue<string>("AccountsDbConnectionString");
         await using var connection = new SqlConnection(connectionString);
         var parameters = new DynamicParameters();
-        parameters.Add("@AccountId", accountId, DbType.Guid);
-        parameters.Add("@Amount", amountInEuro, DbType.Decimal);
+        parameters.Add("@AccountId", accountNumber, DbType.Guid);
+        parameters.Add("@Amount", amountInDollar, DbType.Decimal);
 
         var result = await connection.QuerySingleOrDefaultAsync<Accounts>("DebitAccount", parameters, commandType: CommandType.StoredProcedure);
         

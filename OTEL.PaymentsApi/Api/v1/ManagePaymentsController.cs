@@ -8,7 +8,7 @@ namespace OTEL.PaymentsApi.Api.v1;
 public class ManagePaymentsController(IPaymentsService paymentService, INotificationService notificationService) : ControllerBase
 {
 
-    [HttpPost("transfer")]
+    [HttpPost("new")]
     public async Task<IActionResult> AddNewPayment([FromBody] AddNewPaymentRequestDto requestDto)
     {
         var transactionId = Guid.NewGuid();
@@ -26,8 +26,7 @@ public class ManagePaymentsController(IPaymentsService paymentService, INotifica
 
 public sealed class AddNewPaymentRequestDto
 {
-    public Guid FromAccount { get; set; }
-    public Guid ToAccount { get; set; }
+    public Guid AccountNumber { get; set; }
     public Decimal Amount { get; set; }
     public string CurrencyCode { get; set; } = null!;
 }
