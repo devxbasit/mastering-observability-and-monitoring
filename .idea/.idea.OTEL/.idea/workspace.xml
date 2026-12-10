@@ -19,8 +19,63 @@
     <list default="true" id="cf422fa7-3bcd-44cb-9794-7af5166527ac" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.OTEL/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.OTEL/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Services/AccountsService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Services/AccountsService.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Services/PaymentService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Services/PaymentService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Dtos/RequestDto/DebitAccountRequestDto.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.AccountsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.AccountsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.AccountsApi.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.AccountsApi.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.Core.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/bin/Debug/net10.0/OTEL.Core.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/OTEL.AccountsApi.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/ref/OTEL.AccountsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/ref/OTEL.AccountsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/refint/OTEL.AccountsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/refint/OTEL.AccountsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/bin/Debug/net10.0/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/bin/Debug/net10.0/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/bin/Debug/net10.0/OTEL.Core.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/bin/Debug/net10.0/OTEL.Core.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/OTEL.Core.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/ref/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/ref/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/refint/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Core/obj/Debug/net10.0/refint/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManagerNotificationsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManagerNotificationsController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.Core.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.Core.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.NotificationsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.NotificationsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.NotificationsApi.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/bin/Debug/net10.0/OTEL.NotificationsApi.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/OTEL.NotificationsApi.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/ref/OTEL.NotificationsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/ref/OTEL.NotificationsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/refint/OTEL.NotificationsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/refint/OTEL.NotificationsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.Core.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.Core.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.PaymentsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.PaymentsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.PaymentsApi.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/bin/Debug/net10.0/OTEL.PaymentsApi.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/OTEL.PaymentsApi.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/ref/OTEL.PaymentsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/ref/OTEL.PaymentsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/refint/OTEL.PaymentsApi.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/refint/OTEL.PaymentsApi.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Core.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Shared.Observability/bin/Debug/net10.0/OTEL.Core.pdb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,6 +88,7 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/OTEL.AccountsApi/Dtos/RequestDto/DebitAccountRequestDto.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/OTEL.AccountsApi/Models/Accounts.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/OTEL.Core/BaseResponse.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/OTEL.Shared.Observability/Class1.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/OTEL.Shared.Observability/Extensions/BuilderExtensions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/OTEL.Shared.Observability/Extensions/ServiceExtensions,BuilderExtensions.cs" root0="FORCE_HIGHLIGHTING" />
@@ -42,61 +98,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.525039843686489E-107" />
-      <entry key="MS500" value="4.791304228599536E-22" />
-      <entry key="S2" value="4.794996939465301E-6" />
-      <entry key="S5" value="0.009730175450530131" />
-      <entry key="S10" value="0.1672009409128921" />
-      <entry key="S30" value="2.5510795444483825" />
-      <entry key="S60" value="7.961249553564084" />
-      <entry key="M2" value="17.33567510864788" />
-      <entry key="M5" value="30.615892790281787" />
-      <entry key="M10" value="37.84862032290901" />
-      <entry key="M15" value="41.41835383456009" />
-      <entry key="M30" value="54.35460925888092" />
-      <entry key="H1" value="89.43621766791672" />
-      <entry key="H2" value="138.90939233527578" />
-      <entry key="H4" value="185.05101825327796" />
-      <entry key="D1" value="322.84090128394945" />
-      <entry key="W1" value="403.9144406565946" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.564733119234341E-94" />
+      <entry key="S2" value="3.072447417485903E-23" />
+      <entry key="S5" value="4.815472262919966E-9" />
+      <entry key="S10" value="2.666838682898382E-4" />
+      <entry key="S30" value="0.39157499129429924" />
+      <entry key="S60" value="2.4846990384997105" />
+      <entry key="M2" value="7.39977783364454" />
+      <entry key="M5" value="24.04232729218307" />
+      <entry key="M10" value="49.36126627950103" />
+      <entry key="M15" value="67.30969418726441" />
+      <entry key="M30" value="95.68990819878557" />
+      <entry key="H1" value="115.94632368365578" />
+      <entry key="H2" value="128.14381216491006" />
+      <entry key="H4" value="134.90717770709952" />
+      <entry key="D1" value="224.7850445533171" />
+      <entry key="W1" value="475.07123817421365" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000000406" />
-      <entry key="S5" value="1.00000568323844" />
-      <entry key="S10" value="1.00380099301904" />
-      <entry key="S30" value="1.4304846728306364" />
-      <entry key="S60" value="2.8483863813763346" />
-      <entry key="M2" value="5.377622400115569" />
-      <entry key="M5" value="8.89111394037722" />
-      <entry key="M10" value="10.958067134732715" />
-      <entry key="M15" value="12.14940669337263" />
-      <entry key="M30" value="16.082805896928658" />
-      <entry key="H1" value="24.813724666786865" />
-      <entry key="H2" value="36.036475694861444" />
-      <entry key="H4" value="46.30100470520204" />
-      <entry key="D1" value="82.2836516147854" />
-      <entry key="W1" value="104.91206745743852" />
+      <entry key="S2" value="1.0000000000000757" />
+      <entry key="S5" value="1.0000056488025513" />
+      <entry key="S10" value="1.0024306116385142" />
+      <entry key="S30" value="1.1936120251492628" />
+      <entry key="S60" value="1.749862001752289" />
+      <entry key="M2" value="3.2746872909954776" />
+      <entry key="M5" value="10.27662789491882" />
+      <entry key="M10" value="20.553228671394884" />
+      <entry key="M15" value="27.316267378878212" />
+      <entry key="M30" value="37.43858726336707" />
+      <entry key="H1" value="44.36213659733794" />
+      <entry key="H2" value="48.43909841377965" />
+      <entry key="H4" value="50.66954672598851" />
+      <entry key="D1" value="74.0115776017658" />
+      <entry key="W1" value="139.49960615136047" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.3418995738619134E-9" />
-      <entry key="MS500" value="0.02215843805749154" />
-      <entry key="S2" value="0.38582309594899067" />
-      <entry key="S5" value="0.6913659855085734" />
-      <entry key="S10" value="0.9838476621814927" />
-      <entry key="S30" value="3.841283417879414" />
-      <entry key="S60" value="10.654879187586173" />
-      <entry key="M2" value="22.566906262124924" />
-      <entry key="M5" value="39.40942936284885" />
-      <entry key="M10" value="48.74697761578716" />
-      <entry key="M15" value="53.52439097968071" />
-      <entry key="M30" value="70.41014583327893" />
-      <entry key="H1" value="114.2296867215417" />
-      <entry key="H2" value="174.93135010397265" />
-      <entry key="H4" value="231.34281874829637" />
-      <entry key="D1" value="405.1222539342536" />
-      <entry key="W1" value="508.82612231316614" />
+      <entry key="MS100" value="0.0027052919299041505" />
+      <entry key="MS500" value="0.306508715013289" />
+      <entry key="S2" value="0.7440647097143004" />
+      <entry key="S5" value="0.8884781173607824" />
+      <entry key="S10" value="0.9451419692896685" />
+      <entry key="S30" value="1.5604673634809" />
+      <entry key="S60" value="4.212323617166539" />
+      <entry key="M2" value="10.647204780136041" />
+      <entry key="M5" value="34.27874444245646" />
+      <entry key="M10" value="69.8732338913087" />
+      <entry key="M15" value="94.58907015095902" />
+      <entry key="M30" value="133.10293182343926" />
+      <entry key="H1" value="160.29321385933648" />
+      <entry key="H2" value="176.57455653629526" />
+      <entry key="H4" value="185.5723451769006" />
+      <entry key="D1" value="298.79526529307986" />
+      <entry key="W1" value="614.5704169105715" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,6 +173,7 @@
     ".NET Launch Settings Profile.OTEL.AccountsApi: https.executor": "Debug",
     ".NET Launch Settings Profile.OTEL.NotificationsApi: https.executor": "Debug",
     ".NET Launch Settings Profile.OTEL.PaymentsApi: https.executor": "Debug",
+    "Compound.https:all.executor": "Debug",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -130,7 +187,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+    "settings.editor.selected.configurable": "preferences.accessibility"
   }
 }]]></component>
   <component name="RunManager" selected="Compound.https:all">

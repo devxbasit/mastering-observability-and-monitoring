@@ -10,21 +10,19 @@ public class ManagerNotificationsController: ControllerBase
 {
     private static readonly ActivitySource _activitySource = new ActivitySource(ActivitySourceNames.NotificationsApi);
     
-    public ManagerNotificationsController()
-    {
-    }
-    
-    
     [HttpPost("send")]
     public async Task<IActionResult> SendNotification([FromBody] SendNotificationRequestDto requestDto)
     {
         using var activity = _activitySource?.StartActivity("SendNotifcation", ActivityKind.Internal);
         activity?.SetTag("notificationApi.transactionId", requestDto.TransactionId);
         await SendNotification();
-        return Ok("Notification has been sent successfully!");
+        return Ok(new SendNotificationResponseDto()
+        {
+            IsSuccess = true
+        });
     }
     
-
+    
     private async Task<bool> SendNotification()
     {
         await Task.Delay(1000);
@@ -38,3 +36,10 @@ public sealed class SendNotificationRequestDto
 {
     public Guid TransactionId { get; set; }
 }
+
+
+public sealed class SendNotificationResponseDto
+{
+    public bool IsSuccess { get; set; }
+}
+
