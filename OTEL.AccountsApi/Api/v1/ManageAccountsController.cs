@@ -1,4 +1,6 @@
+using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Net.Http.Headers;
 using OTEL.AccountsApi.Services;
 
 namespace OTEL.AccountsApi.Api.v1;
@@ -10,6 +12,8 @@ public class ManageAccountsController(IAccountsService accountsService) : Contro
     [HttpPost("debit")]
     public async Task<IActionResult> DebitAccount([FromBody] DebitAccountRequestDto debitAccountRequestDto)
     {
+        Console.WriteLine($"AccountsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}");
+
         var resultDebitAccountResponse = await accountsService.DebitAccount(debitAccountRequestDto.AccountNumber, debitAccountRequestDto.AmountInDollar);
 
         if (!resultDebitAccountResponse)

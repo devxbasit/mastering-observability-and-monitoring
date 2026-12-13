@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Net.Http.Headers;
 using OTEL.Core;
 
 namespace OTEL.NotificationsApi.Api.V1;
@@ -13,6 +14,8 @@ public class ManageNotificationsController: ControllerBase
     [HttpPost("send")]
     public async Task<IActionResult> SendNotification([FromBody] SendNotificationRequestDto requestDto)
     {
+        Console.WriteLine($"NotificationsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}");
+
         using var activity = _activitySource?.StartActivity("SendNotifcation", ActivityKind.Internal);
         activity?.SetTag("notificationApi.transactionId", requestDto.TransactionId);
         await SendNotification();

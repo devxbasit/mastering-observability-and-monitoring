@@ -18,7 +18,7 @@ public sealed class PaymentService(IConfiguration _configuration, IHttpClientFac
     private static readonly ActivitySource _activitySource = new(ActivitySourceNames.PaymentsApi);
 
     public async Task<bool> ProcessPayment(AddNewPaymentRequestDto requestDto)
-    {
+    {   
         using var activity = _activitySource.StartActivity("ProcessPayment", ActivityKind.Internal);
         activity?.SetTag("payment.amount", requestDto.Amount);
         activity?.SetTag("payment.account", requestDto.AccountNumber);

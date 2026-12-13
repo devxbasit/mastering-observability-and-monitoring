@@ -1,4 +1,7 @@
+using System.Diagnostics;
+using System.Net.Http.Headers;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Net.Http.Headers;
 using OTEL.PaymentsApi.Services;
 
 namespace OTEL.PaymentsApi.Api.v1;
@@ -7,20 +10,21 @@ namespace OTEL.PaymentsApi.Api.v1;
 [ApiController]
 public class ManagePaymentsController(IPaymentsService paymentService, INotificationService notificationService) : ControllerBase
 {
-
     [HttpPost("new")]
     public async Task<IActionResult> AddNewPayment([FromBody] AddNewPaymentRequestDto requestDto)
     {
+        Console.WriteLine($"PaymentsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}");
+
         var transactionId = Guid.NewGuid();
         var resultPaymentResponse = await paymentService.ProcessPayment(requestDto);
-        
+
         if (!resultPaymentResponse) return Ok(new AddNewPaymentResponseDto() { IsSuccess = false, TransactionId = transactionId, Message = "Something went wrong while processing the payment!" });
-        
+
         var resultNotificationResponse = await notificationService.SendNotification(transactionId);
 
         if (!resultNotificationResponse) return Ok(new AddNewPaymentResponseDto() { IsSuccess = false, TransactionId = transactionId, Message = "Something went wrong while processing the payment!" });
-        
-        return Ok(new AddNewPaymentResponseDto() { IsSuccess = true, TransactionId = transactionId, Message = $"Payment of {requestDto.Amount} { requestDto.CurrencyCode.Trim().ToUpper() } has been processed successfully!" });
+
+        return Ok(new AddNewPaymentResponseDto() { IsSuccess = true, TransactionId = transactionId, Message = $"Payment of {requestDto.Amount} {requestDto.CurrencyCode.Trim().ToUpper()} has been processed successfully!" });
     }
 }
 

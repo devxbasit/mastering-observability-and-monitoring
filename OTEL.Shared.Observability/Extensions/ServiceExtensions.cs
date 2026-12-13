@@ -19,8 +19,7 @@ public static class ServiceExtensions
                     .AddAspNetCoreInstrumentation()
                     .AddHttpClientInstrumentation()
                     .AddSqlClientInstrumentation()
-                    .AddSource(serviceName)
-                    .AddSource("System.Net.Http");
+                    .AddSource(serviceName);
             });
         
         return services;
