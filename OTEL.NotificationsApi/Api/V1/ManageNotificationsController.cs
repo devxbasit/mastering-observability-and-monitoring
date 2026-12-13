@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Net.Http.Headers;
+using OpenTelemetry;
 using OTEL.Core;
 
 namespace OTEL.NotificationsApi.Api.V1;
@@ -14,11 +15,15 @@ public class ManageNotificationsController: ControllerBase
     [HttpPost("send")]
     public async Task<IActionResult> SendNotification([FromBody] SendNotificationRequestDto requestDto)
     {
-        Console.WriteLine($"NotificationsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}");
+        Console.WriteLine($"NotificationsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}, Incoming Baggage Header: {Request.Headers[HeaderNames.Baggage]}");
 
         using var activity = _activitySource?.StartActivity("SendNotifcation", ActivityKind.Internal);
         activity?.SetTag("notificationApi.transactionId", requestDto.TransactionId);
-        await SendNotification();
+
+        var priority = Baggage.GetBaggage("request.priority");
+        var paymentChannel = Baggage.GetBaggage("request.payment.channel");
+        
+        await SendNotification(priority, paymentChannel);
         return Ok(new SendNotificationResponseDto()
         {
             IsSuccess = true
@@ -26,11 +31,13 @@ public class ManageNotificationsController: ControllerBase
     }
     
     
-    private async Task<bool> SendNotification()
+    private async Task<bool> SendNotification(string? priority, string? paymentChannel)
     {
+        Console.WriteLine($"NotificationsApi\t-> Request Priority: { priority ?? "null" }");
+        Console.WriteLine($"NotificationsApi\t-> Request Payment Channel: { paymentChannel ?? "null" }");
         await Task.Delay(1000);
         await Task.CompletedTask;
-        return true;
+        return true;    
     }
 }
 

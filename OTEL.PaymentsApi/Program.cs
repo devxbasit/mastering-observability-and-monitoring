@@ -36,6 +36,8 @@ app.MapControllers();
 app.UseHttpsRedirection();
 
 
+
+
 app.Use(async (context, next) =>
 {
     context.Response.OnStarting(() =>

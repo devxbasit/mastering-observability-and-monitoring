@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Net.Http.Headers;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Net.Http.Headers;
+using OpenTelemetry;
 using OTEL.PaymentsApi.Services;
 
 namespace OTEL.PaymentsApi.Api.v1;
@@ -13,9 +14,12 @@ public class ManagePaymentsController(IPaymentsService paymentService, INotifica
     [HttpPost("new")]
     public async Task<IActionResult> AddNewPayment([FromBody] AddNewPaymentRequestDto requestDto)
     {
-        Console.WriteLine($"PaymentsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}");
+        Console.WriteLine($"PaymentsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}, Incoming Baggage Header: {Request.Headers[HeaderNames.Baggage]}");
 
         var transactionId = Guid.NewGuid();
+        Baggage.SetBaggage("request.priority", "high");
+        Baggage.SetBaggage("request.payment.channel", "mobile-app");
+        
         var resultPaymentResponse = await paymentService.ProcessPayment(requestDto);
 
         if (!resultPaymentResponse) return Ok(new AddNewPaymentResponseDto() { IsSuccess = false, TransactionId = transactionId, Message = "Something went wrong while processing the payment!" });

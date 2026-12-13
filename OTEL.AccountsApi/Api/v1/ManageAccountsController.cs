@@ -12,7 +12,7 @@ public class ManageAccountsController(IAccountsService accountsService) : Contro
     [HttpPost("debit")]
     public async Task<IActionResult> DebitAccount([FromBody] DebitAccountRequestDto debitAccountRequestDto)
     {
-        Console.WriteLine($"AccountsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}");
+        Console.WriteLine($"AccountsApi\t-> TraceId: {Activity.Current?.TraceId}, Span Id: {Activity.Current?.SpanId}, ParentSpanId {Activity.Current?.ParentSpanId}, Incoming TraceParent Header: {Request.Headers[HeaderNames.TraceParent]}, Incoming Baggage Header: {Request.Headers[HeaderNames.Baggage]}");
 
         var resultDebitAccountResponse = await accountsService.DebitAccount(debitAccountRequestDto.AccountNumber, debitAccountRequestDto.AmountInDollar);
 

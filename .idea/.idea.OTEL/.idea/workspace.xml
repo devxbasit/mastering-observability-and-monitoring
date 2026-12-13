@@ -18,9 +18,12 @@
   <component name="ChangeListManager">
     <list default="true" id="cf422fa7-3bcd-44cb-9794-7af5166527ac" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.OTEL/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.OTEL/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Services/AccountsService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Services/AccountsService.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Sql/schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Sql/schema.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Services/PaymentService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Services/PaymentService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManageNotificationsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManageNotificationsController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ReadMe.md" beforeDir="false" afterPath="$PROJECT_DIR$/ReadMe.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,61 +60,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="6.0639641458965215E-52" />
-      <entry key="MS500" value="5.970081975508519E-11" />
-      <entry key="S2" value="0.004059956009965103" />
-      <entry key="S5" value="0.2061984403541175" />
-      <entry key="S10" value="1.1049756169683298" />
-      <entry key="S30" value="4.768797938123521" />
-      <entry key="S60" value="7.409210113510641" />
-      <entry key="M2" value="9.584812625580605" />
-      <entry key="M5" value="17.78972564374521" />
-      <entry key="M10" value="42.82856366153571" />
-      <entry key="M15" value="66.8017966183476" />
-      <entry key="M30" value="119.10385555029923" />
-      <entry key="H1" value="176.226851231725" />
-      <entry key="H2" value="224.11166580292573" />
-      <entry key="H4" value="259.5156642061289" />
-      <entry key="D1" value="600.8495747917838" />
-      <entry key="W1" value="1194.0201089640718" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000196646257" />
+      <entry key="S2" value="1.0174773649354656" />
+      <entry key="S5" value="1.2961234610422339" />
+      <entry key="S10" value="1.7677194642138514" />
+      <entry key="S30" value="2.4527360766677035" />
+      <entry key="S60" value="2.70442958272426" />
+      <entry key="M2" value="2.846278468026622" />
+      <entry key="M5" value="2.9370245429408977" />
+      <entry key="M10" value="2.969176182661524" />
+      <entry key="M15" value="3.0243649188398933" />
+      <entry key="M30" value="5.372227078963705" />
+      <entry key="H1" value="22.139863874792955" />
+      <entry key="H2" value="74.78444100082584" />
+      <entry key="H4" value="176.99731182544346" />
+      <entry key="D1" value="672.4468290373436" />
+      <entry key="W1" value="1367.6682989834176" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000395233704" />
-      <entry key="S5" value="1.0019392659008752" />
-      <entry key="S10" value="1.0750305924491796" />
-      <entry key="S30" value="1.8740456533366276" />
-      <entry key="S60" value="2.625427167857638" />
-      <entry key="M2" value="3.3849700141285526" />
-      <entry key="M5" value="6.790197070453234" />
-      <entry key="M10" value="14.891615975983376" />
-      <entry key="M15" value="21.944561784410222" />
-      <entry key="M30" value="37.75873689946367" />
-      <entry key="H1" value="57.23770609207317" />
-      <entry key="H2" value="75.14175430287972" />
-      <entry key="H4" value="88.46443974012584" />
-      <entry key="D1" value="170.1099753760087" />
-      <entry key="W1" value="311.7861720035633" />
+      <entry key="MS100" value="7.435741727606793E-49" />
+      <entry key="MS500" value="2.4238977358710376E-10" />
+      <entry key="S2" value="0.005464509713239257" />
+      <entry key="S5" value="0.18402940573365484" />
+      <entry key="S10" value="0.6040664420967867" />
+      <entry key="S30" value="1.34058737249669" />
+      <entry key="S60" value="1.6372311265475907" />
+      <entry key="M2" value="1.8094927592360392" />
+      <entry key="M5" value="1.921487584232584" />
+      <entry key="M10" value="1.9604730861291582" />
+      <entry key="M15" value="1.9800301913859681" />
+      <entry key="M30" value="2.34470039517296" />
+      <entry key="H1" value="5.002843639027516" />
+      <entry key="H2" value="15.147483706442427" />
+      <entry key="H4" value="39.05142022836953" />
+      <entry key="D1" value="159.71611784023978" />
+      <entry key="W1" value="326.92084399913915" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007139308204917188" />
-      <entry key="MS500" value="0.372161313851002" />
-      <entry key="S2" value="0.7851110407141445" />
-      <entry key="S5" value="1.1136733721644425" />
-      <entry key="S10" value="2.127007260517755" />
-      <entry key="S30" value="6.608361521596569" />
-      <entry key="S60" value="10.009505121862059" />
-      <entry key="M2" value="12.952676714847238" />
-      <entry key="M5" value="24.55954010781883" />
-      <entry key="M10" value="57.69042334309681" />
-      <entry key="M15" value="88.7137580665232" />
-      <entry key="M30" value="156.8296678797896" />
-      <entry key="H1" value="233.4366505718003" />
-      <entry key="H2" value="299.2337883533884" />
-      <entry key="H4" value="347.96788794021734" />
-      <entry key="D1" value="770.9556048006323" />
-      <entry key="W1" value="1505.8052588715207" />
+      <entry key="MS100" value="0.9526379980439373" />
+      <entry key="MS500" value="0.9903428914655005" />
+      <entry key="S2" value="1.0183097496597682" />
+      <entry key="S5" value="1.4460710706678803" />
+      <entry key="S10" value="2.3149945265031997" />
+      <entry key="S30" value="3.7505174661662615" />
+      <entry key="S60" value="4.315386449171504" />
+      <entry key="M2" value="4.6412136641382755" />
+      <entry key="M5" value="4.852318856789167" />
+      <entry key="M10" value="4.926488005122694" />
+      <entry key="M15" value="5.002261745596113" />
+      <entry key="M30" value="7.71553347417128" />
+      <entry key="H1" value="27.140763923330244" />
+      <entry key="H2" value="89.92838676303847" />
+      <entry key="H4" value="216.0436791569873" />
+      <entry key="D1" value="832.1593088492094" />
+      <entry key="W1" value="1694.5880799317708" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -256,6 +259,45 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManageNotificationsController.cs</url>
+          <line>19</line>
+          <properties documentPath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManageNotificationsController.cs" containingFunctionPresentation="Method 'SendNotification'">
+            <startOffsets>
+              <option value="858" />
+            </startOffsets>
+            <endOffsets>
+              <option value="952" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs</url>
+          <line>16</line>
+          <properties documentPath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" containingFunctionPresentation="Method 'DebitAccount'">
+            <startOffsets>
+              <option value="749" />
+            </startOffsets>
+            <endOffsets>
+              <option value="894" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs</url>
+          <line>18</line>
+          <properties documentPath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" containingFunctionPresentation="Method 'AddNewPayment'">
+            <startOffsets>
+              <option value="830" />
+            </startOffsets>
+            <endOffsets>
+              <option value="865" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

@@ -36,7 +36,6 @@ public class AccountsService(IConfiguration _configuration) : IAccountsService
             activity?.SetTag("account.operation.debit.status", operationStatus);
             activity?.SetTag("account.operation.debit.status.return-id", result.AccountId);
             
-            
             if (operationStatus)
             {
                 activity?.SetTag("account.operation.debit.status.message", "ok");
@@ -53,6 +52,7 @@ public class AccountsService(IConfiguration _configuration) : IAccountsService
             }; 
             
             activity?.SetTag("account.operation.debit.status.message", debitErrorReason);
+            activity?.AddEvent(new ActivityEvent("AccountDebitFailed"));
             activity?.SetStatus(ActivityStatusCode.Error, "Debit Failed!");
             return operationStatus;
         }
