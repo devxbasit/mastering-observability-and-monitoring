@@ -18,21 +18,9 @@
   <component name="ChangeListManager">
     <list default="true" id="cf422fa7-3bcd-44cb-9794-7af5166527ac" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.OTEL/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.OTEL/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Models/Accounts.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Models/Accounts.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Program.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Services/AccountsService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Services/AccountsService.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/Sql/schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/Sql/schema.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.AccountsApi/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.AccountsApi/appsettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManageNotificationsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/Api/V1/ManageNotificationsController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.NotificationsApi/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.NotificationsApi/appsettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Program.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/Services/PaymentService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/Services/PaymentService.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.PaymentsApi/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.PaymentsApi/appsettings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.Shared.Observability/Extensions/ServiceExtensions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.Shared.Observability/Extensions/ServiceExtensions.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTEL.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/OTEL.sln.DotSettings.user" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,6 +30,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "devxbasit"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/devxbasit/mastering-observability-and-monitoring.git",
+    "accountId": "ddf79503-8fcb-40fa-bdb0-19665d041943"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/OTEL.AccountsApi/Models/Accounts.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/OTEL.PaymentsApi/Extensions/ServiceExtensions.cs" root0="FORCE_HIGHLIGHTING" />
@@ -57,61 +57,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000001636" />
-      <entry key="MS500" value="1.0049430576724065" />
-      <entry key="S2" value="1.8232216512562314" />
-      <entry key="S5" value="3.4215901663913098" />
-      <entry key="S10" value="4.619139061547431" />
-      <entry key="S30" value="6.832594531100735" />
-      <entry key="S60" value="9.089625397894013" />
-      <entry key="M2" value="13.026478321455988" />
-      <entry key="M5" value="21.105443142646973" />
-      <entry key="M10" value="31.63942371887984" />
-      <entry key="M15" value="41.74285275336942" />
-      <entry key="M30" value="64.41927746593329" />
-      <entry key="H1" value="86.3133332771322" />
-      <entry key="H2" value="102.04543497213152" />
-      <entry key="H4" value="115.3048301208113" />
-      <entry key="D1" value="441.31342701009163" />
-      <entry key="W1" value="1024.4927818993183" />
+      <entry key="MS100" value="6.0639641458965215E-52" />
+      <entry key="MS500" value="5.970081975508519E-11" />
+      <entry key="S2" value="0.004059956009965103" />
+      <entry key="S5" value="0.2061984403541175" />
+      <entry key="S10" value="1.1049756169683298" />
+      <entry key="S30" value="4.768797938123521" />
+      <entry key="S60" value="7.409210113510641" />
+      <entry key="M2" value="9.584812625580605" />
+      <entry key="M5" value="17.78972564374521" />
+      <entry key="M10" value="42.82856366153571" />
+      <entry key="M15" value="66.8017966183476" />
+      <entry key="M30" value="119.10385555029923" />
+      <entry key="H1" value="176.226851231725" />
+      <entry key="H2" value="224.11166580292573" />
+      <entry key="H4" value="259.5156642061289" />
+      <entry key="D1" value="600.8495747917838" />
+      <entry key="W1" value="1194.0201089640718" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.2712733538753639E-24" />
-      <entry key="MS500" value="1.6628297610677002E-5" />
-      <entry key="S2" value="0.06385751118376048" />
-      <entry key="S5" value="0.3332393341026205" />
-      <entry key="S10" value="0.5995127570612176" />
-      <entry key="S30" value="1.1168040005286601" />
-      <entry key="S60" value="1.481217675242241" />
-      <entry key="M2" value="1.9397537368652027" />
-      <entry key="M5" value="3.3490433580506656" />
-      <entry key="M10" value="7.096175736210438" />
-      <entry key="M15" value="11.78814544968058" />
-      <entry key="M30" value="23.304830663220926" />
-      <entry key="H1" value="34.844079314266054" />
-      <entry key="H2" value="43.20003621383471" />
-      <entry key="H4" value="49.05033548015229" />
-      <entry key="D1" value="124.1025328053406" />
-      <entry key="W1" value="262.93027615264486" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000395233704" />
+      <entry key="S5" value="1.0019392659008752" />
+      <entry key="S10" value="1.0750305924491796" />
+      <entry key="S30" value="1.8740456533366276" />
+      <entry key="S60" value="2.625427167857638" />
+      <entry key="M2" value="3.3849700141285526" />
+      <entry key="M5" value="6.790197070453234" />
+      <entry key="M10" value="14.891615975983376" />
+      <entry key="M15" value="21.944561784410222" />
+      <entry key="M30" value="37.75873689946367" />
+      <entry key="H1" value="57.23770609207317" />
+      <entry key="H2" value="75.14175430287972" />
+      <entry key="H4" value="88.46443974012584" />
+      <entry key="D1" value="170.1099753760087" />
+      <entry key="W1" value="311.7861720035633" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.2851909289671531" />
-      <entry key="MS500" value="0.7818211454642117" />
-      <entry key="S2" value="1.7448655040039807" />
-      <entry key="S5" value="3.610870873256464" />
-      <entry key="S10" value="5.107559350835962" />
-      <entry key="S30" value="7.882088273174144" />
-      <entry key="S60" value="10.515806761241025" />
-      <entry key="M2" value="14.916402360398266" />
-      <entry key="M5" value="24.412141040200016" />
-      <entry key="M10" value="38.695826134337764" />
-      <entry key="M15" value="53.491472405691766" />
-      <entry key="M30" value="87.68935931352678" />
-      <entry key="H1" value="121.13268267299294" />
-      <entry key="H2" value="145.23017137888536" />
-      <entry key="H4" value="164.34621885102396" />
-      <entry key="D1" value="565.4127471824827" />
-      <entry key="W1" value="1287.4221509837023" />
+      <entry key="MS100" value="0.007139308204917188" />
+      <entry key="MS500" value="0.372161313851002" />
+      <entry key="S2" value="0.7851110407141445" />
+      <entry key="S5" value="1.1136733721644425" />
+      <entry key="S10" value="2.127007260517755" />
+      <entry key="S30" value="6.608361521596569" />
+      <entry key="S60" value="10.009505121862059" />
+      <entry key="M2" value="12.952676714847238" />
+      <entry key="M5" value="24.55954010781883" />
+      <entry key="M10" value="57.69042334309681" />
+      <entry key="M15" value="88.7137580665232" />
+      <entry key="M30" value="156.8296678797896" />
+      <entry key="H1" value="233.4366505718003" />
+      <entry key="H2" value="299.2337883533884" />
+      <entry key="H4" value="347.96788794021734" />
+      <entry key="D1" value="770.9556048006323" />
+      <entry key="W1" value="1505.8052588715207" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -126,30 +126,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Launch Settings Profile.OTEL.AccountsApi: http.executor": "Debug",
-    ".NET Launch Settings Profile.OTEL.AccountsApi: https.executor": "Debug",
-    ".NET Launch Settings Profile.OTEL.NotificationsApi: https.executor": "Debug",
-    ".NET Launch Settings Profile.OTEL.PaymentsApi: https.executor": "Debug",
-    "Compound.https:all.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "com.jetbrains.opentelemetry.toolwindow.stripe.promo": "true",
-    "full.screen.before.presentation.mode": "false",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Launch Settings Profile.OTEL.AccountsApi: http.executor&quot;: &quot;Debug&quot;,
+    &quot;.NET Launch Settings Profile.OTEL.AccountsApi: https.executor&quot;: &quot;Debug&quot;,
+    &quot;.NET Launch Settings Profile.OTEL.NotificationsApi: https.executor&quot;: &quot;Debug&quot;,
+    &quot;.NET Launch Settings Profile.OTEL.PaymentsApi: https.executor&quot;: &quot;Debug&quot;,
+    &quot;Compound.https:all.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;com.jetbrains.opentelemetry.toolwindow.stripe.promo&quot;: &quot;true&quot;,
+    &quot;full.screen.before.presentation.mode&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Compound.https:all">
     <configuration name="https:all" type="CompoundRunConfigurationType">
       <toRun name="OTEL.AccountsApi: https" type="LaunchSettings" />
@@ -256,32 +256,6 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs</url>
-          <line>16</line>
-          <properties documentPath="$PROJECT_DIR$/OTEL.AccountsApi/Api/v1/ManageAccountsController.cs" containingFunctionPresentation="Method 'DebitAccount'">
-            <startOffsets>
-              <option value="684" />
-            </startOffsets>
-            <endOffsets>
-              <option value="829" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="4" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs</url>
-          <line>17</line>
-          <properties documentPath="$PROJECT_DIR$/OTEL.PaymentsApi/Api/v1/ManagePaymentsController.cs" containingFunctionPresentation="Method 'AddNewPayment'">
-            <startOffsets>
-              <option value="744" />
-            </startOffsets>
-            <endOffsets>
-              <option value="779" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="6" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

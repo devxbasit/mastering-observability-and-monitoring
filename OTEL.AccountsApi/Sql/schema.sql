@@ -19,14 +19,20 @@ BEGIN
     IF NOT EXISTS(SELECT TOP 1 1 FROM Accounts WHERE AccountId = @AccountId)
     BEGIN
         SELECT -1 AS AccountId, 999 as Balance
-        RETURN
+        RETURN;
     END 
 
 
     IF EXISTS(SELECT TOP 1 1 FROM Accounts WHERE AccountId = @AccountId AND Balance < @Amount)
     BEGIN
      SELECT -2 AS AccountId
-     RETURN
+     RETURN;
+    END
+
+    IF (@Amount <= 0)
+    BEGIN
+        SELECT -3 as AccountId
+        RETURN;
     END
 
 
