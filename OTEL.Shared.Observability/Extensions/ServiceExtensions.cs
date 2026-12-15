@@ -1,4 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
+using OpenTelemetry.Metrics;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 
@@ -8,7 +9,8 @@ public static class ServiceExtensions
 {
     public static IServiceCollection AddObservability(this IServiceCollection services, string serviceName, string serviceVersion)
     {
-        services.AddOpenTelemetry()
+        services
+            .AddOpenTelemetry()
             .ConfigureResource(resource =>
             {
                 resource.AddService(serviceName: serviceName, serviceVersion: serviceVersion);
@@ -20,7 +22,17 @@ public static class ServiceExtensions
                     .AddHttpClientInstrumentation()
                     .AddSqlClientInstrumentation()
                     .AddSource(serviceName);
-            });
+            })
+            .WithMetrics(options =>
+            {
+              options
+                  .AddAspNetCoreInstrumentation()
+                  .AddHttpClientInstrumentation()
+                  .AddSqlClientInstrumentation()
+                  .AddRuntimeInstrumentation();
+                  //.AddMeter() - Todo
+            })
+            .WithLogging();
         
         return services;
     }

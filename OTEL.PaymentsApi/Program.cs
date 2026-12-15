@@ -12,6 +12,7 @@ builder.Services.AddControllers();
 
 
 builder.Services.AddObservability(ActivitySourceNames.PaymentsApi, "1.0");
+
 builder.Services.ConfigureOpenTelemetryTracerProvider(provider =>
 {
     provider
@@ -21,6 +22,7 @@ builder.Services.ConfigureOpenTelemetryTracerProvider(provider =>
             options.Endpoint = new Uri(builder.Configuration.GetRequiredSection("Oltp").GetValue<string>("OtlpEndpoint"));
         });
 });
+
 
 // register http clients
 builder.Services.RegisterHttpClients(builder.Configuration);
@@ -34,8 +36,6 @@ var app = builder.Build();
 // Configure the HTTP request pipeline.
 app.MapControllers();
 app.UseHttpsRedirection();
-
-
 
 
 app.Use(async (context, next) =>
@@ -53,5 +53,7 @@ app.Use(async (context, next) =>
 
     await next();
 });
+
+
 
 app.Run();

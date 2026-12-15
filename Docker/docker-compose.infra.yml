@@ -1,0 +1,8 @@
+services:
+    jaeger:
+      container_name: 'Jaeger'
+      image: jaegertracing/jaeger:2.23.0
+      ports:
+        - '16686:16686'
+        - '4317:4317'
+        - '4318:4318'
