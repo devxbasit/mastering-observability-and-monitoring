@@ -22,17 +22,17 @@ public static class ServiceExtensions
                     .AddHttpClientInstrumentation()
                     .AddSqlClientInstrumentation()
                     .AddSource(serviceName);
-            })
-            .WithMetrics(options =>
-            {
-              options
-                  .AddAspNetCoreInstrumentation()
-                  .AddHttpClientInstrumentation()
-                  .AddSqlClientInstrumentation()
-                  .AddRuntimeInstrumentation();
-                  //.AddMeter() - Todo
-            })
-            .WithLogging();
+            });
+            // .WithMetrics(options =>
+            // {
+            //   options
+            //       .AddAspNetCoreInstrumentation()
+            //       .AddHttpClientInstrumentation()
+            //       .AddSqlClientInstrumentation()
+            //       .AddRuntimeInstrumentation();
+            //       //.AddMeter() - Todo
+            // })
+            // .WithLogging();
         
         return services;
     }

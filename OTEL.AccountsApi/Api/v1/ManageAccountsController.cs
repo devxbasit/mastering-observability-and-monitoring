@@ -21,7 +21,7 @@ public class ManageAccountsController(IAccountsService accountsService) : Contro
             return Ok(new DebitAccountResponseDto() { IsSuccess = false, TransactionId = Guid.NewGuid() });
         }
 
-        if (debitAccountRequestDto.AmountInDollar % 2 != 0) await Task.Delay(2000); 
+        if (debitAccountRequestDto.AmountInDollar % 2 != 0) await Task.Delay(0); 
 
         return Ok(new DebitAccountResponseDto() { IsSuccess = true, TransactionId = Guid.NewGuid() });
     }

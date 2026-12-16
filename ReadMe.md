@@ -1,5 +1,9 @@
 # Mastering observability and monitoring
 
+# Commands
+- `docker compose -f docker-compose.infra.yaml up`
+- `docker compose -f docker-compose.infra.yaml down`
+
 # prerequisites
 
 - Sql Server

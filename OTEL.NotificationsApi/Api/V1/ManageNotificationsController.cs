@@ -35,7 +35,7 @@ public class ManageNotificationsController: ControllerBase
     {
         Console.WriteLine($"NotificationsApi\t-> Request Priority: { priority ?? "null" }");
         Console.WriteLine($"NotificationsApi\t-> Request Payment Channel: { paymentChannel ?? "null" }");
-        await Task.Delay(1000);
+        await Task.Delay(0);
         await Task.CompletedTask;
         return true;    
     }

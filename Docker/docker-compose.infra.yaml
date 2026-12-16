@@ -16,4 +16,4 @@ services:
     depends_on:
       - jaeger
     volumes:
-      - './otel-collector.config.yml:/etc/otelcol-contrib/config.yaml'
+      - './otel-collector.config.yaml:/etc/otelcol-contrib/config.yaml'
