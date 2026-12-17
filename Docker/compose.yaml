@@ -1,0 +1,7 @@
+name: mastering-observability-and-monitoring
+
+include:
+  - ./jaeger/jaeger.compose.yaml                                  # Backend + UI
+  - ./open-search/open-search.compose.yaml                        # Backend
+  - ./open-search-dashboard/open-search-dashboard.compose.yaml    # UI
+  - ./otel-collector/otel-collector.compose.yaml                  # Collector + Collector Config

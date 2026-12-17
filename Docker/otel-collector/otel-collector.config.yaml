@@ -1,0 +1,55 @@
+extensions:
+  health_check:
+    endpoint: 0.0.0.0:13133
+  
+  zpages:
+    endpoint: 0.0.0.0:55679                             # http://localhost:55679/debug/servicez
+  
+  file_storage:                                         # lets exporters persist their sending queue to disk, instead of keeping it only in memory.
+    directory: /var/lib/otelcol/file_storage
+    create_directory: true
+
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+      http:
+        endpoint: 0.0.0.0:4318
+
+processors:
+  memory_limiter:                 # Starts refusing new data once soft limit is reached. Receivers return errors, so senders retry later.
+    check_interval: 3s            
+    limit_percentage: 80          # hard limit
+    spike_limit_percentage: 20    # keep buffer before you hit hard limit. softlimt = hardlimit - spikelimit 
+  
+  batch:
+    timeout: 5s
+
+exporters:
+  debug:
+    verbosity: detailed           # basic | normal | detailed
+  
+  otlp_grpc/jaeger:
+    endpoint: jaeger:4317
+    tls:
+      insecure: true
+      
+    sending_queue:
+      enabled: true
+      queue_size: 5000
+      storage: file_storage
+  
+  opensearch:
+    http:
+      endpoint: http://opensearch:9200
+      tls:
+        insecure_skip_verify: true
+
+service:
+  extensions: [ health_check, zpages, file_storage]
+  pipelines:
+    traces:
+      receivers: [ otlp ]
+      processors: [ memory_limiter, batch ]
+      exporters: [ otlp_grpc/jaeger, debug, opensearch ]
